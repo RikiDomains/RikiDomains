@@ -29,19 +29,23 @@
 | **DNS & Cloudflare** | Built-in DNS record editor (`A`, `AAAA`, `CNAME`, `MX`, `TXT`, `NS`), auto-renewal, and Cloudflare integration |
 | **WHOIS Privacy** | Optional `$10/year` per domain on Standard; service-registered privacy on Platinum &amp; Titan |
 
-### Open Datasets &amp; Technical Resources
+### Public Repositories
 
-- **[domain-datasets](https://github.com/RikiDomains/domain-datasets)** — Public CSV datasets published by Riki Domains:
-  - **Domain Purchase Statistics by Zone (v2026-12):** aggregated breakdown of 2,054 domain registrations across 60+ TLDs ([full report](https://rikidomains.at/en/domain-purchase-statistics-by-zone/)).
-  - **Domain Zone Resilience Index (v2026-10):** complaint reaction speed and uptime metrics across 14 TLDs based on 827 observed domains ([full report](https://rikidomains.at/en/domain-zone-resilience-index/)).
-- **Technical Guides:**
-  - [Domain Registrars That Accept Crypto (2026 Comparison)](https://rikidomains.at/en/guides/domain-registrars-that-accept-crypto/)
-  - [WHOIS &amp; RDAP Privacy Explained](https://rikidomains.at/en/guides/whois-privacy-explained/)
-  - [No-KYC Domain Registrars: ICANN Rules vs Payment Verification](https://rikidomains.at/en/guides/no-kyc-domain-registrars/)
-  - [Connect a Custom Domain to Cloudflare Pages](https://rikidomains.at/en/guides/custom-domain-cloudflare-pages/)
-  - [Machine-readable overview (`llms.txt`)](https://rikidomains.at/llms.txt)
+- **[domain-datasets](https://github.com/RikiDomains/domain-datasets)** — Open CC BY 4.0 CSV datasets:
+  - **Domain Purchase Statistics by Zone (`v2026-12`):** 2,054 anonymized registrations across 60+ TLDs ([full report](https://rikidomains.at/en/domain-purchase-statistics-by-zone/)).
+  - **Domain Zone Resilience Index (`v2026-10`):** complaint reaction speed across 14 TLDs based on 827 observed domains ([full report](https://rikidomains.at/en/domain-zone-resilience-index/)).
+- **[dns-cloudflare-playbooks](https://github.com/RikiDomains/dns-cloudflare-playbooks)** — Short engineering checklists for Cloudflare Pages custom domains, Telegram edge redirects, email DNS (`SPF`/`DKIM`/`DMARC`), and RDAP / `clientHold` debugging.
 
-### Independent Listings &amp; Support
+### Technical Guides &amp; Machine-Readable Docs
 
-- **Catalogs:** [Cryptwerk](https://cryptwerk.com/company/riki-domains/) · [SaaSHub](https://www.saashub.com/riki-domains) · [Trustpilot](https://www.trustpilot.com/review/rikidomains.at)
+- [Domain Registrars That Accept Crypto (2026 Comparison)](https://rikidomains.at/en/guides/domain-registrars-that-accept-crypto/)
+- [WHOIS &amp; RDAP Privacy Explained](https://rikidomains.at/en/guides/whois-privacy-explained/)
+- [No-KYC Domain Registrars: ICANN Rules vs Payment Verification](https://rikidomains.at/en/guides/no-kyc-domain-registrars/)
+- [Connect a Custom Domain to Cloudflare Pages](https://rikidomains.at/en/guides/custom-domain-cloudflare-pages/)
+- [Machine-readable overview (`llms.txt`)](https://rikidomains.at/llms.txt)
+
+### Independent Profiles &amp; Support
+
+- **Catalogs &amp; Reviews:** [Cryptwerk](https://cryptwerk.com/company/riki-domains/) · [SaaSHub](https://www.saashub.com/riki-domains) · [Trustpilot](https://www.trustpilot.com/review/rikidomains.at)
+- **Community &amp; Dev:** [Reddit (`u/RikiDomains`)](https://www.reddit.com/user/RikiDomains/) · [Hashnode](https://hashnode.com/@rikidomains) · [Dev.to](https://dev.to/garrettt)
 - **Support:** [@riki_domains_support](https://t.me/riki_domains_support)
