@@ -47,5 +47,5 @@
 ### Independent Profiles &amp; Support
 
 - **Catalogs &amp; Reviews:** [Cryptwerk](https://cryptwerk.com/company/riki-domains/) · [SaaSHub](https://www.saashub.com/riki-domains) · [Trustpilot](https://www.trustpilot.com/review/rikidomains.at)
-- **Community &amp; Dev:** [Reddit (`u/RikiDomains`)](https://www.reddit.com/user/RikiDomains/) · [Hashnode](https://hashnode.com/@rikidomains) · [Dev.to](https://dev.to/garrettt)
+- **Community &amp; Dev:** [Reddit (`u/RikiDomains`)](https://www.reddit.com/user/RikiDomains/) · [Hashnode](https://rikidomains.hashnode.dev) · [Dev.to](https://dev.to/rikidomains) · [Product Hunt](https://www.producthunt.com/@rikidomains)
 - **Support:** [@riki_domains_support](https://t.me/riki_domains_support)
